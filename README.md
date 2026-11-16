@@ -5,9 +5,9 @@
 # Nyukers Galaxy © 2010 - 2050
 My last posts:
 <!-- blogger articles start -->
-- <a href="https://nyukers.blogspot.com/2026/11/headless.html" target="_blank">Headless-монтаж.</a>
-- <a href="https://nyukers.blogspot.com/2026/11/capcut.html" target="_blank">АІ-агенти для CapCut.</a>
-- <a href="https://nyukers.blogspot.com/2026/10/blog-post.html" target="_blank">Анатомія одного «чудо-скіла».</a>
+- <a href="https://nyukers.blogspot.com/2026/11/youtube.html" target="_blank">Прокляття YouTube.</a>
+- <a href="https://nyukers.blogspot.com/2026/11/blog-post.html" target="_blank">Творчість проти комерції.</a>
+- <a href="https://nyukers.blogspot.com/2026/11/blog-post_11.html" target="_blank">Феномен "паперового" софту.</a>
 
 <!-- blogger articles end -->
 
