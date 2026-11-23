@@ -5,9 +5,9 @@
 # Nyukers Galaxy © 2010 - 2050
 My last posts:
 <!-- blogger articles start -->
-- <a href="https://nyukers.blogspot.com/2026/11/youtube.html" target="_blank">Прокляття YouTube.</a>
-- <a href="https://nyukers.blogspot.com/2026/11/blog-post.html" target="_blank">Творчість проти комерції.</a>
-- <a href="https://nyukers.blogspot.com/2026/11/blog-post_11.html" target="_blank">Феномен "паперового" софту.</a>
+- <a href="https://nyukers.blogspot.com/2026/11/loop.html" target="_blank">Створення безшовного Loop відео.</a>
+- <a href="https://nyukers.blogspot.com/2026/11/blog-post_21.html" target="_blank">Аби не було війни...</a>
+- <a href="https://nyukers.blogspot.com/2026/11/bat-cmd.html" target="_blank">Відмінність BAT та CMD.</a>
 
 <!-- blogger articles end -->
 
