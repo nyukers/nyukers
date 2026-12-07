@@ -5,9 +5,9 @@
 # Nyukers Galaxy © 2010 - 2050
 My last posts:
 <!-- blogger articles start -->
-- <a href="https://nyukers.blogspot.com/2026/11/blog-post_27.html" target="_blank">Анатомія другого "чуда".</a>
-- <a href="https://nyukers.blogspot.com/2026/11/blog-post_25.html" target="_blank">Видалення фону пакетом.</a>
-- <a href="https://nyukers.blogspot.com/2026/11/loop.html" target="_blank">Створення безшовного Loop відео.</a>
+- <a href="https://nyukers.blogspot.com/2026/12/blog-post.html" target="_blank">Різдво: між Українським корінням і всесвітом Таро</a>
+- <a href="https://nyukers.blogspot.com/2026/12/comfyui-launcher.html" target="_blank">Про ComfyUI Launcher</a>
+- <a href="https://nyukers.blogspot.com/2026/12/omni-flash.html" target="_blank">Негативний промпт в Omni Flash</a>
 
 <!-- blogger articles end -->
 
